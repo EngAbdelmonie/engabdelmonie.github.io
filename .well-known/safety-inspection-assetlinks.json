@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.engabdelmonie.safetyinspection",
+      "sha256_cert_fingerprints": [
+        "9F:86:E5:B3:04:73:CA:78:C0:01:A4:69:24:1D:58:11:C2:FE:68:60:FB:C8:F5:1F:46:26:51:84:06:3F:DB:65"
+      ]
+    }
+  }
+]
