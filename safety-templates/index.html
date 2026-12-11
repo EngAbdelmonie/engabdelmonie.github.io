@@ -1,0 +1,28 @@
+<!DOCTYPE html><html lang="ar" dir="rtl"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>دليل قوالب السلامة المرقم</title>
+<style>body{font-family:system-ui,sans-serif;background:#f3f0ea;color:#16233f;margin:0;padding:24px}
+main{max-width:640px;margin:auto;background:#fff;border-radius:20px;padding:28px;box-shadow:0 8px 30px rgba(22,35,63,.12)}
+h1{color:#16233f} .sub{color:#2456c8;font-size:1.05rem} label{display:block;margin:14px 0 4px;font-weight:600}
+input{width:100%;padding:12px;border:1px solid #c9d2e4;border-radius:10px;box-sizing:border-box}
+button{background:#d97706;color:#fff;border:0;padding:14px 22px;border-radius:12px;font-size:1rem;cursor:pointer;margin-top:18px;width:100%}
+.consent{display:flex;gap:10px;align-items:flex-start;margin-top:16px;font-weight:400}
+.consent input{width:auto;margin-top:4px} .note{color:#5a6478;font-size:.9rem;margin-top:18px}
+#done{display:none;background:#e8eefc;border-radius:14px;padding:18px;margin-top:20px}
+#done a{display:inline-block;background:#2456c8;color:#fff;padding:12px 20px;border-radius:10px;text-decoration:none;margin-top:8px}</style></head>
+<body><main><h1>دليل قوالب السلامة المرقم</h1><p class="sub">36 قالبًا أصليًا: تحليل سلامة وتصاريح وتفتيش وتحقيق وملف مقاول وخطابات — يصلك فورًا على نفس الشاشة.</p>
+<form id="f"><label>الاسم</label><input required name="name">
+<label>البريد أو واتساب</label><input required name="contact">
+<label>التخصص</label><input name="role">
+<label class="consent"><input type="checkbox" required id="consent"><span>أوافق على استلام الدليل ومتابعة مهنية من الشركة الهندسية الذكية، ويمكنني إلغاء الاشتراك في أي وقت.</span></label>
+<button type="submit">أرسل لي الدليل فورًا</button></form>
+<div id="done"><strong>تم! دليلك جاهز الآن:</strong><br><a id="dl" href="download.html">تحميل الدليل</a></div>
+<p class="note">قوالب مساندة للتوعية والتنظيم، ولا تغني عن مراجعة مهندس سلامة مؤهل واعتماد الجهات المختصة. الأمثلة افتراضية موسومة.</p><p class="note">بقيادة ومراجعة مهندس السلامة عبدالمنعم درويش، خبرة أكثر من 12 سنة في مواقع السعودية والخليج — أحد مشاريع إدارلي Idarly، يملكها ويديرها المهندس عبدالمنعم درويش.</p><p class="note">محاضرة مجانية مرتبطة: <a href="../jsa-lecture/?src=guide">تحليل سلامة العمل قبل ما يبدأ النشاط — الأربعاء 8 مساءً بتوقيت الرياض</a></p></main>
+<script>
+const src=new URLSearchParams(location.search).get('src')||'direct';
+document.getElementById('f').addEventListener('submit',e=>{e.preventDefault();
+ if(!document.getElementById('consent').checked)return;
+ document.getElementById('dl').href='download.html?src='+encodeURIComponent(src);
+ document.getElementById('done').style.display='block';
+ document.getElementById('done').scrollIntoView({behavior:'smooth'});});
+</script></body></html>
