@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Free lecture: The Job Safety Analysis (JSA) that survives consultant review</title>
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:"DejaVu Sans",sans-serif;background:#f3f0ea;color:#16233f}
+header{background:#16233f;color:#fff;padding:14px 18px;display:flex;justify-content:space-between;align-items:center}
+header b{font-size:17px}header a{color:#f5b04c;text-decoration:none;font-weight:700}
+main{max-width:880px;margin:0 auto;padding:20px 16px 36px}
+.hero{background:#2456c8;color:#fff;border-radius:18px;padding:26px 24px}
+.hero .tag{display:inline-block;background:#d97706;color:#fff;border-radius:999px;padding:3px 14px;font-size:13px;font-weight:700}
+.hero h1{margin:12px 0 8px;font-size:30px;line-height:1.4}
+.hero p{margin:0;font-size:16px;line-height:1.7;color:#dbe6ff}
+.tiles{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin:14px 0}
+.tile{border-radius:16px;padding:16px;background:#fff;border:1px solid #e3ddd0}
+.tile.amber{background:#fdf0dd}.tile.blue{background:#e3ebfd}.tile.rose{background:#fbe7e4}.tile.green{background:#e2f2e8}
+.tile h3{margin:0 0 6px;font-size:16px}.tile p{margin:0;font-size:14px;line-height:1.7;color:#3c4a63}
+.tile .big{font-size:22px;font-weight:800;color:#16233f}
+.card{background:#fff;border:1px solid #e3ddd0;border-radius:18px;padding:22px}
+.card h2{margin:0 0 14px;font-size:20px}
+label{display:block;font-size:14px;font-weight:700;margin:12px 0 5px}
+input,select,textarea{width:100%;padding:11px 12px;border:1.5px solid #c9d2e4;border-radius:10px;font:inherit;font-size:15px;background:#fbfaf7}
+.consent{display:flex;gap:10px;align-items:flex-start;background:#fdf0dd;border-radius:12px;padding:13px;margin-top:16px;font-size:13.5px;line-height:1.7}
+.consent input{width:auto;margin-top:5px;transform:scale(1.25)}
+button{width:100%;margin-top:16px;background:#d97706;color:#fff;border:0;border-radius:12px;padding:15px;font:inherit;font-size:17px;font-weight:800;cursor:pointer}
+.note{font-size:13px;color:#5b6a84;line-height:1.7;margin-top:14px}
+footer{text-align:center;font-size:13px;color:#5b6a84;line-height:2;padding:0 16px 28px}
+#thanks{display:none;text-align:center;padding:18px 6px}
+#thanks .big{font-size:22px;font-weight:800;color:#177245}
+@media(max-width:560px){.tiles{grid-template-columns:1fr 1fr}.hero h1{font-size:24px}}
+</style></head><body>
+<header><b>From the Site — Free Engineering Lectures</b><a href="index.html">Arabic</a></header>
+<main>
+<section class="hero">
+<span class="tag">Free lecture — measurement pilot</span>
+<h1>Before the activity starts: the Job Safety Analysis (JSA) that survives consultant review</h1>
+<p>A practical 45 minutes: why JSA documents get rejected, how to build a hazards-and-controls table with owners and verification dates, one site example step by step, and a seven-point checklist before you submit.</p>
+</section>
+<div class="tiles">
+<div class="tile amber"><h3>When</h3><p class="big">Wednesday 16 December 2026</p><p>8:00 PM Riyadh time — 45 minutes</p></div>
+<div class="tile blue"><h3>Platform</h3><p class="big">Microsoft Teams</p><p>The joining link arrives in your confirmation message after registration</p></div>
+<div class="tile green"><h3>Who is it for?</h3><p>Safety and MEP engineers and small contractors in Egypt, the Gulf, and worldwide</p></div>
+<div class="tile rose"><h3>You leave with</h3><p>A JSA thinking template + the seven-point checklist sent in the follow-up</p></div>
+</div>
+<section class="card">
+<h2>Reserve your seat</h2>
+<form id="reg">
+<label for="name">Name</label><input id="name" required autocomplete="name">
+<label for="contact">Email or WhatsApp number</label><input id="contact" required autocomplete="email">
+<label for="spec">Specialisation</label>
+<select id="spec" required><option value="">Choose…</option><option>Health and safety</option><option>MEP</option><option>Contractor</option><option>Other</option></select>
+<label for="q">What is the hardest high-risk activity you have faced? (optional)</label><textarea id="q" rows="2"></textarea>
+<div class="consent"><input type="checkbox" id="consent" required>
+<label for="consent" style="margin:0;font-weight:400">I agree to receive confirmation, reminder, and follow-up messages for this lecture at the details I entered, and I can unsubscribe at any time. Your data is never sold and you will not be contacted outside this lecture and its follow-up.</label></div>
+<button type="submit">Confirm registration</button>
+<p class="note">Professional training and awareness led and reviewed by safety engineer Abdelmoniem Darwish, with more than 12 years of experience on Saudi and Gulf sites. No certificate or official accreditation is promised, and the lecture does not replace the applicable code and its approved edition in your project country, nor a licensed engineer or office where one is required.</p>
+</form>
+<div id="thanks"><p class="big">You are registered ✅</p>
+<p>Your confirmation message and joining link are on their way. Add it to your calendar: Wednesday 16 December 2026, 8:00 PM Riyadh time.</p></div>
+</section>
+</main>
+<footer>An Idarly project, owned and managed by engineer Abdelmoniem Darwish</footer>
+<script>
+var src=new URLSearchParams(location.search).get('src')||'direct';
+document.getElementById('reg').addEventListener('submit',function(e){e.preventDefault();
+var v=function(id){return document.getElementById(id).value.trim();};
+var msg='JSA lecture registration'
++'
+'+v('name')+'
+'+v('contact')+'
+'+v('spec')+(v('q')?'
+'+v('q'):'')+'
+[src:'+src+']';
+window.open('https://wa.me/201156307605?text='+encodeURIComponent(msg),'_blank');
+document.getElementById('reg').style.display='none';
+document.getElementById('thanks').style.display='block';});
+</script>
+</body></html>
