@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>سلامة الموقع العملية — دورة تطبيقية كاملة</title>
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:"Noto Kufi Arabic","Noto Sans Arabic",sans-serif;background:#f3f0ea;color:#16233f}
+header{background:#16233f;color:#fff;padding:14px 18px;display:flex;justify-content:space-between;align-items:center}
+header b{font-size:17px}header a{color:#f5b04c;text-decoration:none;font-weight:700}
+main{max-width:880px;margin:0 auto;padding:20px 16px 36px}
+.hero{background:linear-gradient(135deg,#16233f,#2456c8);color:#fff;border-radius:18px;padding:28px 24px}
+.hero .tag{display:inline-block;background:#d97706;color:#fff;border-radius:999px;padding:3px 14px;font-size:13px;font-weight:700}
+.hero h1{margin:12px 0 8px;font-size:32px;line-height:1.5}
+.hero p{margin:0;font-size:16px;line-height:1.9;color:#dbe6ff}
+.tiles{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:14px 0}
+.tile{border-radius:16px;padding:16px;background:#fff;border:1px solid #e3ddd0;text-align:center}
+.tile.amber{background:#fdf0dd}.tile.blue{background:#e3ebfd}.tile.rose{background:#fbe7e4}.tile.green{background:#e2f2e8}
+.tile .big{font-size:26px;font-weight:800;color:#16233f}
+.tile p{margin:4px 0 0;font-size:13.5px;line-height:1.8;color:#3c4a63}
+.card{background:#fff;border:1px solid #e3ddd0;border-radius:18px;padding:22px;margin:14px 0}
+.card h2{margin:0 0 14px;font-size:21px}
+.units{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.unit{border:1px solid #e3ddd0;border-radius:14px;padding:13px 15px;background:#fbfaf7}
+.unit b{color:#2456c8}
+.unit p{margin:4px 0 0;font-size:13.5px;line-height:1.85;color:#3c4a63}
+ul{margin:0;padding-inline-start:22px;line-height:2;font-size:15px}
+.markets{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:12px 0}
+.markets button{padding:14px 8px;border:2px solid #c9d2e4;border-radius:14px;background:#fbfaf7;font:inherit;font-size:16px;font-weight:800;color:#16233f;cursor:pointer}
+.markets button.sel{border-color:#d97706;background:#fdf0dd}
+#price{display:none;text-align:center;background:#fdf0dd;border-radius:16px;padding:20px 14px;margin-top:6px}
+#price .found{font-size:38px;font-weight:800;color:#16233f}
+#price .ref{font-size:16px;color:#5b6a84;text-decoration:line-through}
+#price p{margin:6px 0 0;font-size:14px;line-height:1.9;color:#3c4a63}
+label{display:block;font-size:14px;font-weight:700;margin:12px 0 5px}
+input,select,textarea{width:100%;padding:11px 12px;border:1.5px solid #c9d2e4;border-radius:10px;font:inherit;font-size:15px;background:#fbfaf7}
+.consent{display:flex;gap:10px;align-items:flex-start;background:#fdf0dd;border-radius:12px;padding:13px;margin-top:16px;font-size:13.5px;line-height:1.9}
+.consent input{width:auto;margin-top:5px;transform:scale(1.25)}
+.submit{width:100%;margin-top:16px;background:#d97706;color:#fff;border:0;border-radius:12px;padding:15px;font:inherit;font-size:17px;font-weight:800;cursor:pointer}
+.note{font-size:13px;color:#5b6a84;line-height:1.9;margin-top:14px}
+footer{text-align:center;font-size:13px;color:#5b6a84;line-height:2;padding:0 16px 28px}
+#thanks{display:none;text-align:center;padding:18px 6px}
+#thanks .big{font-size:22px;font-weight:800;color:#177245}
+@media(max-width:640px){.tiles{grid-template-columns:1fr 1fr}.units{grid-template-columns:1fr}.hero h1{font-size:25px}}
+</style></head><body>
+<header><b>من الموقع — سلامة الموقع العملية</b><a href="en.html">English</a></header>
+<main>
+<section class="hero">
+<span class="tag">الدفعة التأسيسية — التسجيل مفتوح</span>
+<h1>سلامة الموقع العملية</h1>
+<p>دورة تطبيقية كاملة بقيادة ومراجعة مهندس سلامة خبرة أكثر من 12 سنة في مواقع السعودية والخليج: من تحليل سلامة العمل JSA إلى إدارة سلامة المشروع، وتخرج بمشروع ملف سلامة مصغر يُراجع بمعايير معلنة.</p>
+</section>
+<div class="tiles">
+<div class="tile amber"><div class="big">10</div><p>وحدات كاملة</p></div>
+<div class="tile blue"><div class="big">40</div><p>درسًا تطبيقيًا</p></div>
+<div class="tile green"><div class="big">30</div><p>ساعة تدريبية تقريبًا</p></div>
+<div class="tile rose"><div class="big">1</div><p>مشروع تخرج عملي</p></div>
+</div>
+<section class="card">
+<h2>وحدات الدورة</h2>
+<div class="units">
+<div class="unit"><b>1 — تحليل سلامة العمل JSA</b><p>وثيقة تصمد أمام مراجعة الاستشاري</p></div>
+<div class="unit"><b>2 — تقييم المخاطر وهرم الضوابط</b><p>سجل مخاطر وقرارات بدء موثقة</p></div>
+<div class="unit"><b>3 — تصاريح العمل وعزل الطاقة</b><p>حزمة تصريح وخطة عزل وقفل واختبار</p></div>
+<div class="unit"><b>4 — التفتيش وإغلاق الملاحظات</b><p>تقرير مصنف وخطة إغلاق حقيقية</p></div>
+<div class="unit"><b>5 — تحقيقات الحوادث والوشيك</b><p>أسباب جذرية وإجراءات تمنع التكرار</p></div>
+<div class="unit"><b>6 — ملف سلامة المقاول</b><p>اعتماد مقاول من الباطن بمعايير معلنة</p></div>
+<div class="unit"><b>7 — الرفع والعمل على ارتفاعات</b><p>خطة رفع وحماية من السقوط وإنقاذ</p></div>
+<div class="unit"><b>8 — الكهرباء والأماكن المحصورة</b><p>عمل بلا جهد وخطة دخول آمنة</p></div>
+<div class="unit"><b>9 — الحفر والهدم والأعمال الساخنة</b><p>خطط عمل لثلاثة أنشطة حرجة</p></div>
+<div class="unit"><b>10 — إدارة سلامة المشروع</b><p>خطة سلامة حية ولوحة مؤشرات</p></div>
+</div>
+</section>
+<section class="card">
+<h2>ماذا تحصل عليه؟</h2>
+<ul>
+<li>جلسات مباشرة عبر الإنترنت بجدول يُعلن قبل بدء الدفعة، وكل وحدة جلستان × 90 دقيقة أو جلسة 3 ساعات.</li>
+<li>قالب قابل للاستخدام فورًا في كل وحدة، وتمرينان ومثالان موقعيان.</li>
+<li>اختبارات قصيرة ومراجعة مشروع تخرجك: ملف سلامة مصغر كامل.</li>
+<li>التقييم: اختبارات الوحدات 40%، التمارين والقوالب 30%، مشروع التخرج 30%.</li>
+</ul>
+</section>
+<section class="card">
+<h2>سعر الدفعة التأسيسية</h2>
+<p style="margin:0;font-size:15px;line-height:1.9">اختر سوقك لعرض سعرك:</p>
+<div class="markets">
+<button type="button" data-market="eg">مصر</button>
+<button type="button" data-market="gulf">الخليج</button>
+<button type="button" data-market="world">العالم</button>
+</div>
+<div id="price">
+<div class="ref" id="refPrice"></div>
+<div class="found" id="foundPrice"></div>
+<p id="priceNote"></p>
+</div>
+<p class="note">السعر التأسيسي للدفعة الأولى فقط، وبعدها يسري السعر المرجعي. الدفع يتم بعد تأكيد تسجيلك، وتُرسل لك بطاقة الدفع الموحدة بقنوات الدفع المتاحة لسوقك — لا تدفع أي مبلغ قبل وصولها.</p>
+</section>
+<section class="card">
+<h2>سجّل في الدفعة التأسيسية</h2>
+<form id="reg">
+<label for="name">الاسم</label><input id="name" required autocomplete="name">
+<label for="contact">البريد الإلكتروني أو رقم واتساب</label><input id="contact" required autocomplete="email">
+<label for="spec">التخصص</label>
+<select id="spec" required><option value="">اختر…</option><option>سلامة وصحة مهنية</option><option>تنفيذ</option><option>MEP</option><option>مقاول</option><option>أخرى</option></select>
+<label for="marketSel">السوق</label>
+<select id="marketSel" required><option value="">اختر سوقك…</option><option value="eg">مصر</option><option value="gulf">الخليج</option><option value="world">العالم</option></select>
+<label for="q">ما أخطر نشاط في موقعك الآن؟ (اختياري)</label><textarea id="q" rows="2"></textarea>
+<div class="consent"><input type="checkbox" id="consent" required>
+<label for="consent" style="margin:0;font-weight:400">أوافق على استلام رسائل تأكيد التسجيل والجدول ومتابعة هذه الدورة على البيانات التي أدخلتها، وأستطيع إلغاء الاشتراك في أي وقت. لا تُباع بياناتك ولا تُراسل خارج غرض الدورة ومتابعتها.</label></div>
+<button class="submit" type="submit">تأكيد التسجيل</button>
+<p class="note">تدريب وتوعية مهنية عملية بقيادة ومراجعة مهندس السلامة عبدالمنعم درويش، خبرة أكثر من 12 سنة في مواقع السعودية والخليج. لا شهادة اعتماد رسمي ولا اعتماد جهة رسمية يُوعد به، والدورة لا تغني عن الكود واللوائح المطبقة في بلد مشروعك ولا عن تقييم الموقع الفعلي ولا عن مهندس أو مكتب مرخص حيث يلزم. كل الأمثلة تعليمية افتراضية موسومة ولا تصلح للتنفيذ كما هي.</p>
+</form>
+<div id="thanks"><p class="big">تم استلام تسجيلك ✅</p>
+<p>سنؤكد مقعدك ونرسل لك بطاقة الدفع الموحدة بقنوات سوقك، ثم جدول الجلسات قبل بدء الدفعة.</p></div>
+</section>
+</main>
+<p style="text-align:center;padding:12px"><a href="../jsa-lecture/">المحاضرة المجانية: تحليل سلامة العمل JSA</a> · <a href="../safety-templates/">دليل قوالب السلامة المرقم</a></p>
+<footer>أحد مشاريع إدارلي <bdi>Idarly</bdi>، يملكها ويديرها المهندس عبدالمنعم درويش</footer>
+<script>
+var PRICES={
+ eg:{label:'مصر',ref:'2,499 جنيهًا',found:'1,999 جنيهًا',note:'السعر التأسيسي للدفعة الأولى في مصر — بدلًا من السعر المرجعي 2,499 جنيهًا.'},
+ gulf:{label:'الخليج',ref:'999 ريالًا',found:'849 ريالًا',note:'السعر التأسيسي للدفعة الأولى في الخليج — بدلًا من السعر المرجعي 999 ريالًا.'},
+ world:{label:'العالم',ref:'299 دولارًا',found:'249 دولارًا',note:'السعر التأسيسي للدفعة الأولى عالميًا — بدلًا من السعر المرجعي 299 دولارًا.'}
+};
+var params=new URLSearchParams(location.search);
+function showPrice(m){
+ if(!PRICES[m])return;
+ document.querySelectorAll('.markets button').forEach(function(b){b.classList.toggle('sel',b.dataset.market===m);});
+ document.getElementById('marketSel').value=m;
+ document.getElementById('refPrice').textContent=PRICES[m].ref;
+ document.getElementById('foundPrice').textContent=PRICES[m].found;
+ document.getElementById('priceNote').textContent=PRICES[m].note;
+ document.getElementById('price').style.display='block';
+}
+document.querySelectorAll('.markets button').forEach(function(b){b.addEventListener('click',function(){showPrice(b.dataset.market);});});
+document.getElementById('marketSel').addEventListener('change',function(){showPrice(this.value);});
+if(params.get('market'))showPrice(params.get('market'));
+document.getElementById('reg').addEventListener('submit',function(e){e.preventDefault();
+var m=document.getElementById('marketSel').value;
+var msg='تسجيل دورة سلامة الموقع العملية (الدفعة التأسيسية)\n'
++'الاسم: '+document.getElementById('name').value+'\n'
++'التواصل: '+document.getElementById('contact').value+'\n'
++'التخصص: '+document.getElementById('spec').value+'\n'
++'السوق: '+PRICES[m].label+' — السعر التأسيسي: '+PRICES[m].found+'\n'
++(document.getElementById('q').value?'أخطر نشاط: '+document.getElementById('q').value+'\n':'')
++'المصدر: '+(params.get('src')||'course-page');
+window.open('https://wa.me/201156307605?text='+encodeURIComponent(msg),'_blank');
+document.getElementById('reg').style.display='none';
+document.getElementById('thanks').style.display='block';});
+</script>
+</body></html>
