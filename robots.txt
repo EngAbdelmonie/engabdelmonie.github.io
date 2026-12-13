@@ -2,6 +2,8 @@ User-agent: *
 Disallow: /darview/demo/
 Disallow: /darview/admin.html
 Disallow: /khaffan/app/
+Disallow: /safety-inspection/
+Allow: /safety-inspection/sales/
 Sitemap: https://engabdelmonie.github.io/khaffan/sitemap.xml
 Sitemap: https://engabdelmonie.github.io/darview/sitemap.xml
 Sitemap: https://engabdelmonie.github.io/scrapi/sitemap.xml
