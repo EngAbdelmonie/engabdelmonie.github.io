@@ -7,6 +7,7 @@ Allow: /safety-inspection/sales/
 Sitemap: https://engabdelmonie.github.io/khaffan/sitemap.xml
 Sitemap: https://engabdelmonie.github.io/darview/sitemap.xml
 Sitemap: https://engabdelmonie.github.io/scrapi/sitemap.xml
+Sitemap: https://engabdelmonie.github.io/safety-inspection/sales/sitemap.xml
 
 # AI training crawlers: blocked by owner policy 2026-12-13. Search/answer crawlers remain allowed.
 
