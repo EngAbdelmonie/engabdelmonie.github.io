@@ -9,6 +9,7 @@ Sitemap: https://engabdelmonie.github.io/darview/sitemap.xml
 Sitemap: https://engabdelmonie.github.io/scrapi/sitemap.xml
 Sitemap: https://engabdelmonie.github.io/safety-inspection/sales/sitemap.xml
 Sitemap: https://engineer.idarly.com/sitemap.xml
+Sitemap: https://engabdelmonie.github.io/mihnaspeak-waitlist/sitemap.xml
 
 # AI training crawlers: blocked by owner policy 2026-12-13. Search/answer crawlers remain allowed.
 
