@@ -1,0 +1,15 @@
+# Projects of Eng. Abdelmoniem Darwish
+> One gateway to all projects: education, software, marketing, interior design, wellness, safety and engineering.
+
+## Projects
+- Thiqa Academy: https://thiqaacademy.com/ — Qur'an and Arabic online for non-native speakers.
+- WayToNoor: https://waytonoor.com/ — Islam for new Muslims, free.
+- Idarly: https://idarly.com/ — websites, apps, ERP/CRM and academies.
+- JazbReach: https://jazbreach.com/ — digital marketing services.
+- Sawwahali: https://sawwahali.pages.dev/ — services marketplace, approved before delivery.
+- DarView: https://engabdelmonie.github.io/darview/ — interior design and finishing.
+- Khaffan: https://engabdelmonie.github.io/khaffan/ — 12-week wellness programme.
+- HSEye: https://engabdelmonie.github.io/safety-inspection/sales/ — safety inspection tool.
+- Digital Engineer by Fawwidni: https://engineer.idarly.com/ — engineering services across all disciplines.
+- Rakidly: https://engabdelmonie.github.io/scrapi/ — scrap and industrial surplus market.
+- MihnaSpeak: https://engabdelmonie.github.io/mihnaspeak-waitlist/ — professional English taught in Arabic.
