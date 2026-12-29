@@ -16,13 +16,13 @@ button{background:#d97706;color:#fff;border:0;padding:14px 22px;border-radius:12
 <label>Specialty</label><input name="role">
 <label class="consent"><input type="checkbox" required id="consent"><span>I agree to receive the guide and professional follow-up from the Smart Engineering Company, and I can unsubscribe at any time.</span></label>
 <button type="submit">Send me the guide now</button></form>
-<div id="done"><strong>Done! Your guide is ready now:</strong><br><a id="dl" href="download.html">Download the guide</a></div>
-<p class="note">Supporting templates for awareness and organisation; they do not replace review by a qualified safety engineer or authority approval. Examples are labelled fictitious.</p><p class="note">Led and reviewed by safety engineer Abdelmoniem Darwish, 12+ years on Saudi and Gulf sites — an Idarly project, owned and managed by Eng. Abdelmoniem Darwish.</p><p class="note">Related free lecture: <a href="../jsa-lecture/en.html?src=guide">Job Safety Analysis before the activity starts — Wednesday 8 PM Riyadh time</a></p></main>
+<div id="done"><strong>Done! Your guide is ready now:</strong><br><a id="dl" href="download-en.html">Download the guide</a></div>
+<p class="note">Supporting templates for awareness and organisation; they do not replace review by a qualified safety engineer or authority approval. Examples are labelled fictitious.</p><p class="note">Led and reviewed by safety engineer Abdelmoniem Darwish, 12+ years on Saudi and Gulf sites — an Idarly project, owned and managed by Eng. Abdelmoniem Darwish.</p><p class="note">Related free lecture: <a href="../jsa-lecture/en.html?src=guide">Job Safety Analysis before the activity starts — Wednesday 8 PM Riyadh time</a></p><p class="note">Please note: the guide PDF is currently the Arabic edition of the 36 templates. The English edition is in preparation, and the download itself works instantly on this screen.</p></main>
 <script>
 const src=new URLSearchParams(location.search).get('src')||'direct';
 document.getElementById('f').addEventListener('submit',e=>{e.preventDefault();
  if(!document.getElementById('consent').checked)return;
- document.getElementById('dl').href='download.html?src='+encodeURIComponent(src);
+ document.getElementById('dl').href='download-en.html?src='+encodeURIComponent(src);
  document.getElementById('done').style.display='block';
  document.getElementById('done').scrollIntoView({behavior:'smooth'});});
 </script><p style="text-align:center;padding:12px"><a href="../safety-course/en.html">Practical Site Safety course — founding cohort</a></p>

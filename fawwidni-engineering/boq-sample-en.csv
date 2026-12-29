@@ -1,0 +1,7 @@
+﻿#,Item,Unit,Quantity,Source
+1,Reinforced concrete for footings,m3,42.50,Dummy drawing A-101
+2,Reinforcement steel for footings,ton,4.25,Dummy bar schedule
+3,Cement block 20 cm,m2,318.00,Dummy plan
+4,Internal plaster,m2,640.00,Dummy plan
+5,Internal paint,m2,640.00,After plaster
+6,Floor ceramic tiles,m2,210.00,Dummy plan
