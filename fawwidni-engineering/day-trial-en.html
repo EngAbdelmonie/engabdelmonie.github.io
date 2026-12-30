@@ -1,0 +1,238 @@
+<!DOCTYPE html><html lang="en" dir="ltr"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Daily Input Trial | Digital Engineer by Fawwidni</title><meta name="description" content="Enter one day of site data and instantly get a daily site report, updated quantities, a task list, and a draft letter ready for your review and approval. Instant trial, no sign-up.">
+<link rel="canonical" href="https://engineer.idarly.com/day-trial-en.html">
+<link rel="alternate" hreflang="ar" href="https://engineer.idarly.com/day-trial.html">
+<link rel="alternate" hreflang="en" href="https://engineer.idarly.com/day-trial-en.html">
+<link rel="alternate" hreflang="x-default" href="https://engineer.idarly.com/day-trial.html">
+<meta property="og:type" content="website"><meta property="og:title" content="Daily Input Trial | Digital Engineer by Fawwidni">
+<meta property="og:description" content="Enter one day of site data and instantly get a daily site report, updated quantities, a task list, and a draft letter ready for your review and approval. Instant trial, no sign-up."><meta property="og:url" content="https://engineer.idarly.com/day-trial-en.html">
+<style>
+*{box-sizing:border-box}body{font-family:system-ui,sans-serif;background:#f3f0ea;color:#16233f;margin:0;padding:0}
+main{width:100%;max-width:1100px;margin:auto;padding:20px 16px 90px}
+header{background:#16233f;color:#fff;padding:26px 16px;border-bottom:5px solid #c9a227}
+header .in{max-width:1100px;margin:auto}h1{margin:0 0 8px;font-size:1.7rem}header p{margin:6px 0;line-height:1.7}
+.warn{background:#fdf0f0;border:1px solid #d99;border-radius:12px;padding:12px 16px;font-weight:700;color:#8a1f1f}
+.note{background:#eef3ff;border-radius:12px;padding:12px 16px;line-height:1.7}
+section.card{background:#fff;border-radius:16px;padding:18px;margin:16px 0;box-shadow:0 1px 4px rgba(0,0,0,.08)}
+h2{margin-top:0;color:#16233f}.grid{display:grid;grid-template-columns:1fr;gap:12px}
+@media(min-width:700px){.grid{grid-template-columns:1fr 1fr}.grid .full{grid-column:1/-1}}
+label{display:block;font-weight:700;margin-bottom:4px}
+input,textarea,select{width:100%;padding:11px;border:1px solid #b9c4da;border-radius:10px;font:inherit;background:#fff}
+textarea{min-height:96px}.row{border:1px solid #d7deee;border-radius:12px;padding:12px;margin:10px 0}
+.row .grid{grid-template-columns:1fr 1fr}@media(min-width:700px){.row .grid{grid-template-columns:repeat(3,1fr)}}
+button{font:inherit;cursor:pointer;border:0;border-radius:12px;padding:13px 20px;font-weight:700}
+.btn{background:#2456c8;color:#fff}.btn2{background:#16233f;color:#fff}.btn3{background:#e7ecf7;color:#16233f}
+.btn-wa{background:#1faa55;color:#fff;text-decoration:none;display:inline-block;padding:13px 20px;border-radius:12px;font-weight:700}
+.rm{background:#f6e3e3;color:#8a1f1f;padding:8px 14px;margin-top:8px}
+.actions{display:flex;flex-wrap:wrap;gap:10px;margin:14px 0}
+nav.top{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0}
+nav.top a{background:#16233f;color:#fff;text-decoration:none;padding:10px 16px;border-radius:10px;font-weight:700}
+.tblwrap{overflow-x:auto;-webkit-overflow-scrolling:touch}table{width:100%;border-collapse:collapse;margin:10px 0;min-width:560px}th,td{border:1px solid #c9d2e4;padding:9px;text-align:start}
+th{background:#16233f;color:#fff}.overdue{color:#8a1f1f;font-weight:700}.open{color:#8a1f1f;font-weight:700}
+.kpis{display:grid;grid-template-columns:1fr 1fr;gap:10px}@media(min-width:700px){.kpis{grid-template-columns:repeat(4,1fr)}}
+.kpi{background:#eef3ff;border-radius:12px;padding:14px;text-align:center}.kpi b{display:block;font-size:1.35rem}
+#errors{display:none}.letter{white-space:pre-wrap;line-height:1.9;background:#fffdf4;border:1px solid #e3d9ae;border-radius:12px;padding:16px}
+.fixednav{position:fixed;bottom:14px;inset-inline-start:14px;z-index:9999;display:flex;gap:8px}
+.fixednav button{background:#16233f;color:#fff;padding:10px 16px}
+@media print{nav.top,.actions,.fixednav,#input-area,header .lead{display:none}body{background:#fff}main{padding:0}}
+</style></head><body>
+<header><div class="in"><h1>Daily Input Trial</h1><p class="lead">Enter one day of your project data and the system instantly prepares four outputs: a daily site report, updated quantities with completion percentages, a task and overdue list, and a draft letter. All are drafts for your human review and approval, with no official approval or stamp.</p></div></header>
+<main>
+<nav class="top"><a href="en.html">Main site</a><a href="boq-sample-en.html">Quantity takeoff sample</a><a href="day-trial.html">Arabic version</a></nav>
+<p class="note">The data you see now is labelled dummy data for the trial. Replace it with your real day and press Generate. Calculations run on your device only; nothing is sent to us or stored by us.</p>
+<div id="input-area">
+<section class="card"><h2>Day data</h2><div class="grid">
+<div class="full"><label for="project">Project name</label><input id="project" value="Trial logistics warehouse, fully dummy data"></div>
+<div><label for="date">Date</label><input id="date" type="date" value="2026-12-30"></div>
+<div><label for="weather">Weather and its impact</label><input id="weather" value="Sunny, high 31 C, light wind, no weather stoppage"></div>
+<div><label for="labor-planned">Planned labor (count)</label><input id="labor-planned" type="number" min="0" step="1" inputmode="numeric" value="50"></div>
+<div><label for="labor-actual">Actual labor (count)</label><input id="labor-actual" type="number" min="0" step="1" inputmode="numeric" value="46"></div>
+<div><label for="labor-note">Labor breakdown (optional)</label><input id="labor-note" value="Carpenters 14, steel fixers 11, laborers 18, supervisors 3"></div>
+<div><label for="equipment">Equipment (optional)</label><input id="equipment" value="Tower crane 1, concrete mixers 2, concrete pump 1, standby generator 1"></div>
+<div class="full"><label for="work">Work done today (one line per item)</label><textarea id="work">Cast footings on axes B and C
+Reinforcement for ground-floor columns
+Block walls on the north external side
+Waterproofing for east-zone footings
+Backfill and compaction around finished footings</textarea></div>
+<div class="full"><label for="issues">Problems and blockers (one line each)</label><textarea id="issues">Waterproofing sample approval delayed by the consultant for 3 days
+20 cm block stock enough for two days only</textarea></div>
+</div></section>
+<section class="card"><h2>Safety notes</h2><div id="safety-rows"></div>
+<div class="actions"><button type="button" class="btn3" onclick="safetyRow()">Add safety note</button></div></section>
+<section class="card"><h2>Quantity items</h2><div id="qty-rows"></div>
+<div class="actions"><button type="button" class="btn3" onclick="qtyRow()">Add quantity item</button></div></section>
+<section class="card"><h2>Tasks</h2><div id="task-rows"></div>
+<div class="actions"><button type="button" class="btn3" onclick="taskRow()">Add task</button></div></section>
+<section class="card"><h2>Draft letter</h2><div class="grid">
+<div><label for="letter-to">To</label><input id="letter-to" value="Supervising consultant (dummy name in this trial)"></div>
+<div><label for="letter-subject">Subject</label><input id="letter-subject" value="Request to approve the footing waterproofing sample"></div>
+<div class="full"><label for="letter-body">Letter body (optional)</label><textarea id="letter-body">Please note that the waterproofing sample was submitted three days ago and approval has not reached us yet. Continuing the waterproofing item depends on sample approval so the item does not stop or proceed with unapproved materials. Please approve or share comments within two working days; we are ready for any additional inspection or test.</textarea></div>
+</div></section>
+<div id="errors" class="warn" role="alert"></div>
+<div class="actions"><button type="button" class="btn" onclick="generate()">Generate the four outputs</button>
+<button type="button" class="btn3" onclick="location.reload()">Restore dummy data</button>
+<a class="btn-wa" href="https://wa.me/201156307605?text=Hello%2C%20I%20came%20from%20the%20Daily%20Input%20Trial%20page%20on%20the%20Digital%20Engineer%20by%20Fawwidni%20website%20%28engineer.idarly.com%29%20and%20I%20want%20to%20request%20an%20engineering%20service" target="_blank" rel="noopener">WhatsApp us</a></div>
+<p id="gen-msg" aria-live="polite"></p>
+</div>
+<div id="outputs" style="display:none">
+<section class="card"><h2>Outputs ready for your review</h2><p class="warn">Draft for review. No letter is sent and no figure is approved before the engineer reviews and approves it.</p>
+<div class="kpis" id="kpis"></div></section>
+<section class="card"><h2>Daily site report</h2><div id="out-report"></div></section>
+<section class="card"><h2>Updated completed quantities</h2><div id="out-qty"></div></section>
+<section class="card"><h2>Tasks and overdue items</h2><div id="out-tasks"></div></section>
+<section class="card"><h2>Draft letter</h2><div class="letter" id="out-letter"></div></section>
+<div class="actions"><button type="button" class="btn" onclick="window.print()">Print or save PDF</button>
+<button type="button" class="btn2" onclick="download('daily-report.txt', lastText, 'text/plain;charset=utf-8')">Download report as text</button>
+<button type="button" class="btn2" onclick="download('daily-quantities.csv', lastCsv, 'text/csv;charset=utf-8')">Download quantities CSV</button>
+<a class="btn-wa" href="https://wa.me/201156307605?text=Hello%2C%20I%20came%20from%20the%20Daily%20Input%20Trial%20page%20on%20the%20Digital%20Engineer%20by%20Fawwidni%20website%20%28engineer.idarly.com%29%20and%20I%20want%20to%20request%20an%20engineering%20service" target="_blank" rel="noopener">WhatsApp us</a></div>
+</div>
+<p class="note">Honest limits: this trial covers the daily cycle only. Weekly and monthly reports, payment certificates, and claims are not built here and are not presented as available. Figures come from your input; the decision and signature stay with the human engineer.</p>
+<nav class="top"><a href="en.html">Main site</a><a href="boq-sample-en.html">Quantity takeoff sample</a><a href="day-trial.html">Arabic version</a></nav>
+</main>
+<div class="fixednav"><button type="button" onclick="history.back()" aria-label="Back">Back</button><button type="button" onclick="history.forward()" aria-label="Forward">Forward</button></div>
+<script>
+const T = {"labor_line": "Labor: {a} of {p} planned, {pct}%", "avg_day": "Average achievement of today's plan: {v}%", "avg_cum": "Average overall completion: {v}%", "overdue_n": "Overdue tasks: {n} of {t}", "open_n": "Open safety notes: {n} of {t}", "cum": "Cumulative", "of": "of", "day_pct": "Today achievement", "cum_pct": "Overall completion", "alerts": "Alerts from today's data", "al_overdue": "You have {n} overdue task(s) needing a decision today.", "al_safety": "Open safety note: {x}. Close it only after a real inspection and the safety officer's signature.", "al_low": "Item {x} achieved only {v}% of today's plan.", "al_labor": "Labor attendance is {v}% of plan.", "al_none": "No alerts from today's data.", "letter_greet": "Dear Sir,", "letter_close": "Yours faithfully,", "letter_sign": "Site engineer: ..........   Signature: ..........   Date: ......", "letter_subj": "Subject: ", "err_project": "Enter the project name.", "err_labor": "Planned and actual labor must be zero or more, and planned must be above zero.", "err_qty_row": "Quantity item {n}: name and unit are required, total must be above zero, and the other figures zero or more.", "err_qty_over": "Item {x}: cumulative exceeds the item total. Check the figures.", "err_task_row": "Task {n}: enter the task name.", "err_safety_row": "Safety note {n}: enter the note text or remove it.", "generated": "Outputs generated below. Review them figure by figure before any approval.", "status": {"overdue": "Overdue", "progress": "In progress", "done": "Done", "sched": "Scheduled", "open": "Open", "closed": "Closed"}, "rep_project": "Project", "rep_date": "Date", "rep_weather": "Weather", "rep_work": "Work done today", "rep_issues": "Problems and blockers", "rep_safety": "Safety", "rep_equip": "Equipment", "rep_labor_note": "Labor breakdown", "csv_head": ["Item", "Unit", "Total", "Previous cumulative", "Planned today", "Done today", "Cumulative to date", "Overall completion %", "Today achievement %"], "q_name": "Item", "q_unit": "Unit", "q_total": "Item total", "q_prev": "Previously completed (cumulative)", "q_planned": "Planned today", "q_done": "Done today", "t_name": "Task", "t_owner": "Owner", "t_due": "Due date", "t_status": "Status", "safety_note": "Note", "safety_status": "Status", "remove": "Remove", "err_h": "Check your input first:"};
+const $ = id => document.getElementById(id);
+const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const fmt = (tpl, o) => tpl.replace(/\{(\w+)\}/g, (m,k)=> o[k] !== undefined ? o[k] : m);
+const num = v => { const n = parseFloat(String(v).replace(',','.')); return Number.isFinite(n) ? n : NaN; };
+const r1 = v => Math.round(v*10)/10;
+
+function qtyRow(d){ d = d || ['','', '', '', '', ''];
+  const div = document.createElement('div'); div.className='row qty-row';
+  div.innerHTML = `<div class="grid">
+    <div><label>${T.q_name}</label><input class="q-name" value="${esc(d[0])}"></div>
+    <div><label>${T.q_unit}</label><input class="q-unit" value="${esc(d[1])}"></div>
+    <div><label>${T.q_total}</label><input class="q-total" type="number" min="0" step="any" inputmode="decimal" value="${esc(d[2])}"></div>
+    <div><label>${T.q_prev}</label><input class="q-prev" type="number" min="0" step="any" inputmode="decimal" value="${esc(d[3])}"></div>
+    <div><label>${T.q_planned}</label><input class="q-planned" type="number" min="0" step="any" inputmode="decimal" value="${esc(d[4])}"></div>
+    <div><label>${T.q_done}</label><input class="q-done" type="number" min="0" step="any" inputmode="decimal" value="${esc(d[5])}"></div>
+  </div><button type="button" class="rm" onclick="this.parentElement.remove()">${T.remove}</button>`;
+  $('qty-rows').appendChild(div); }
+function taskRow(d){ d = d || ['','','','progress'];
+  const div = document.createElement('div'); div.className='row task-row';
+  div.innerHTML = `<div class="grid">
+    <div><label>${T.t_name}</label><input class="t-name" value="${esc(d[0])}"></div>
+    <div><label>${T.t_owner}</label><input class="t-owner" value="${esc(d[1])}"></div>
+    <div><label>${T.t_due}</label><input class="t-due" type="date" value="${esc(d[2])}"></div>
+    <div><label>${T.t_status}</label><select class="t-status">
+      ${['overdue','progress','done','sched'].map(s=>`<option value="${s}" ${s===d[3]?'selected':''}>${T.status[s]}</option>`).join('')}
+    </select></div>
+  </div><button type="button" class="rm" onclick="this.parentElement.remove()">${T.remove}</button>`;
+  $('task-rows').appendChild(div); }
+function safetyRow(d){ d = d || ['','open'];
+  const div = document.createElement('div'); div.className='row safety-row';
+  div.innerHTML = `<div class="grid">
+    <div><label>${T.safety_note}</label><input class="s-note" value="${esc(d[0])}"></div>
+    <div><label>${T.safety_status}</label><select class="s-status">
+      <option value="open" ${d[1]==='open'?'selected':''}>${T.status.open}</option>
+      <option value="closed" ${d[1]==='closed'?'selected':''}>${T.status.closed}</option>
+    </select></div>
+  </div><button type="button" class="rm" onclick="this.parentElement.remove()">${T.remove}</button>`;
+  $('safety-rows').appendChild(div); }
+
+function compute(d){
+  const rows = d.quantities.map(q => { const cum = q.prev + q.done;
+    return {...q, cum, cumPct: q.total>0 ? cum/q.total*100 : 0,
+            dayPct: q.planned>0 ? q.done/q.planned*100 : null}; });
+  const dayPcts = rows.filter(r=>r.dayPct!==null).map(r=>r.dayPct);
+  return { rows,
+    laborPct: d.laborPlanned>0 ? d.laborActual/d.laborPlanned*100 : 0,
+    avgDay: dayPcts.length ? dayPcts.reduce((a,b)=>a+b,0)/dayPcts.length : 0,
+    avgCum: rows.length ? rows.reduce((a,r)=>a+r.cumPct,0)/rows.length : 0,
+    overdue: d.tasks.filter(t=>t.status==='overdue').length,
+    openSafety: d.safety.filter(s=>s.status==='open').length };
+}
+if (typeof module !== 'undefined') module.exports = { compute };
+
+function readInput(){
+  const errors = [];
+  const project = $('project').value.trim();
+  if (!project) errors.push(T.err_project);
+  const laborPlanned = num($('labor-planned').value), laborActual = num($('labor-actual').value);
+  if (!(laborPlanned>0) || !(laborActual>=0)) errors.push(T.err_labor);
+  const quantities = [];
+  document.querySelectorAll('.qty-row').forEach((row,i)=>{
+    const q = { name: row.querySelector('.q-name').value.trim(), unit: row.querySelector('.q-unit').value.trim(),
+      total: num(row.querySelector('.q-total').value), prev: num(row.querySelector('.q-prev').value),
+      planned: num(row.querySelector('.q-planned').value), done: num(row.querySelector('.q-done').value) };
+    if (!q.name || !q.unit || !(q.total>0) || !(q.prev>=0) || !(q.planned>=0) || !(q.done>=0))
+      errors.push(fmt(T.err_qty_row,{n:i+1}));
+    else if (q.prev + q.done > q.total) errors.push(fmt(T.err_qty_over,{x:q.name}));
+    quantities.push(q); });
+  const tasks = [];
+  document.querySelectorAll('.task-row').forEach((row,i)=>{
+    const t = { name: row.querySelector('.t-name').value.trim(), owner: row.querySelector('.t-owner').value.trim(),
+      due: row.querySelector('.t-due').value, status: row.querySelector('.t-status').value };
+    if (!t.name) errors.push(fmt(T.err_task_row,{n:i+1}));
+    tasks.push(t); });
+  const safety = [];
+  document.querySelectorAll('.safety-row').forEach((row,i)=>{
+    const s = { note: row.querySelector('.s-note').value.trim(), status: row.querySelector('.s-status').value };
+    if (!s.note) errors.push(fmt(T.err_safety_row,{n:i+1}));
+    safety.push(s); });
+  const lines = id => $(id).value.split('\n').map(x=>x.trim()).filter(Boolean);
+  return { errors, data: { project, date: $('date').value, weather: $('weather').value.trim(),
+    laborPlanned, laborActual, laborNote: $('labor-note').value.trim(), equipment: $('equipment').value.trim(),
+    work: lines('work'), issues: lines('issues'), quantities, tasks, safety,
+    letterTo: $('letter-to').value.trim(), letterSubject: $('letter-subject').value.trim(),
+    letterBody: $('letter-body').value.trim() } };
+}
+
+let lastText = '', lastCsv = '';
+function generate(){
+  const {errors, data:d} = readInput();
+  const box = $('errors');
+  if (errors.length){ box.style.display='block';
+    box.innerHTML = '<b>'+esc(T.err_h)+'</b><ul>'+errors.map(e=>'<li>'+esc(e)+'</li>').join('')+'</ul>';
+    $('outputs').style.display='none'; box.scrollIntoView && box.scrollIntoView({behavior:'smooth'}); return; }
+  box.style.display='none';
+  const R = compute(d);
+  const alerts = [];
+  if (R.overdue) alerts.push(fmt(T.al_overdue,{n:R.overdue}));
+  d.safety.filter(s=>s.status==='open').forEach(s=>alerts.push(fmt(T.al_safety,{x:s.note})));
+  R.rows.filter(r=>r.dayPct!==null && r.dayPct<90).forEach(r=>alerts.push(fmt(T.al_low,{x:r.name,v:r1(r.dayPct)})));
+  if (R.laborPct<95) alerts.push(fmt(T.al_labor,{v:r1(R.laborPct)}));
+  if (!alerts.length) alerts.push(T.al_none);
+  const letter = [d.letterTo, T.letter_subj + d.letterSubject, T.letter_greet, d.letterBody,
+                  T.letter_close, T.letter_sign].filter(Boolean).join('\n');
+  $('kpis').innerHTML =
+    `<div class="kpi"><b>${r1(R.laborPct)}%</b>${esc(fmt(T.labor_line,{a:d.laborActual,p:d.laborPlanned,pct:r1(R.laborPct)}))}</div>
+     <div class="kpi"><b>${r1(R.avgDay)}%</b>${esc(T.avg_day.replace('{v}',r1(R.avgDay)))}</div>
+     <div class="kpi"><b>${r1(R.avgCum)}%</b>${esc(T.avg_cum.replace('{v}',r1(R.avgCum)))}</div>
+     <div class="kpi"><b>${R.overdue} / ${R.openSafety}</b>${esc(fmt(T.overdue_n,{n:R.overdue,t:d.tasks.length}))} · ${esc(fmt(T.open_n,{n:R.openSafety,t:d.safety.length}))}</div>`;
+  $('out-report').innerHTML =
+    `<p><b>${esc(T.rep_project)}:</b> ${esc(d.project)}</p>
+     <p><b>${esc(T.rep_date)}:</b> ${esc(d.date)}</p>
+     <p><b>${esc(T.rep_weather)}:</b> ${esc(d.weather)}</p>
+     <p>${esc(fmt(T.labor_line,{a:d.laborActual,p:d.laborPlanned,pct:r1(R.laborPct)}))}${d.laborNote ? ' — '+esc(d.laborNote) : ''}</p>
+     ${d.equipment ? `<p><b>${esc(T.rep_equip)}:</b> ${esc(d.equipment)}</p>` : ''}
+     <h3>${esc(T.rep_work)}</h3><ul>${d.work.map(x=>'<li>'+esc(x)+'</li>').join('')}</ul>
+     <h3>${esc(T.rep_issues)}</h3><ul>${d.issues.map(x=>'<li>'+esc(x)+'</li>').join('')}</ul>
+     <h3>${esc(T.rep_safety)}</h3><ul>${d.safety.map(s=>`<li class="${s.status==='open'?'open':''}">${esc(s.note)} — ${esc(T.status[s.status])}</li>`).join('')}</ul>
+     <h3>${esc(T.alerts)}</h3><ul>${alerts.map(a=>'<li>'+esc(a)+'</li>').join('')}</ul>`;
+  $('out-qty').innerHTML = '<div class="tblwrap"><table><tr>' + T.csv_head.map(h=>'<th>'+esc(h)+'</th>').join('') + '</tr>' +
+    R.rows.map(r=>`<tr><td>${esc(r.name)}</td><td>${esc(r.unit)}</td><td>${r.total}</td><td>${r.prev}</td><td>${r.planned}</td><td>${r.done}</td><td>${r1(r.cum)}</td><td>${r1(r.cumPct)}%</td><td>${r.dayPct===null?'—':r1(r.dayPct)+'%'}</td></tr>`).join('') +
+    `</table></div><p>${esc(fmt(T.avg_day,{v:r1(R.avgDay)}))} · ${esc(fmt(T.avg_cum,{v:r1(R.avgCum)}))}</p>`;
+  $('out-tasks').innerHTML = '<div class="tblwrap"><table><tr><th>'+esc(T.t_name)+'</th><th>'+esc(T.t_owner)+'</th><th>'+esc(T.t_due)+'</th><th>'+esc(T.t_status)+'</th></tr>' +
+    d.tasks.map(t=>`<tr><td class="${t.status==='overdue'?'overdue':''}">${esc(t.name)}</td><td>${esc(t.owner)}</td><td>${esc(t.due)}</td><td class="${t.status==='overdue'?'overdue':''}">${esc(T.status[t.status])}</td></tr>`).join('') + '</table></div>';
+  $('out-letter').textContent = letter;
+  lastText = [T.r_report, T.rep_project+': '+d.project, T.rep_date+': '+d.date,
+    fmt(T.labor_line,{a:d.laborActual,p:d.laborPlanned,pct:r1(R.laborPct)}),
+    fmt(T.avg_day,{v:r1(R.avgDay)}), fmt(T.avg_cum,{v:r1(R.avgCum)}),
+    fmt(T.overdue_n,{n:R.overdue,t:d.tasks.length}), fmt(T.open_n,{n:R.openSafety,t:d.safety.length}),
+    '', T.alerts, ...alerts, '', T.r_letter, letter].join('\n');
+  lastCsv = '\ufeff' + [T.csv_head.join(','),
+    ...R.rows.map(r=>[r.name,r.unit,r.total,r.prev,r.planned,r.done,r1(r.cum),r1(r.cumPct),r.dayPct===null?'':r1(r.dayPct)]
+      .map(v=>'"'+String(v).replace(/"/g,'""')+'"').join(','))].join('\n');
+  $('outputs').style.display='block';
+  $('gen-msg').textContent = T.generated;
+  $('outputs').scrollIntoView && $('outputs').scrollIntoView({behavior:'smooth'});
+}
+function download(name, text, type){ const a=document.createElement('a');
+  a.href=URL.createObjectURL(new Blob([text],{type})); a.download=name; a.click();
+  setTimeout(()=>URL.revokeObjectURL(a.href), 2000); }
+
+if (typeof document !== 'undefined') { [["Footing concrete", "m3", 420, 268, 36, 32], ["Reinforcement steel", "t", 58, 39.5, 4.5, 4.5], ["Block masonry", "m2", 1850, 1120, 140, 118], ["Waterproofing", "m2", 960, 410, 80, 80], ["Backfill and compaction", "m3", 2400, 1710, 150, 132]].forEach(qtyRow); [["Waterproofing sample approval from the consultant", "Technical office engineer", "2026-12-27", "overdue"], ["Order a new batch of 20 cm blocks", "Procurement officer", "2026-12-29", "overdue"], ["Inspect east facade scaffold and renew its tag", "Safety officer", "2026-12-31", "progress"], ["Book concrete pump for slab casting", "Site engineer", "2026-12-31", "progress"], ["Hand column reinforcement schedule to steel fixers", "Technical office engineer", "2026-12-30", "done"], ["Inspect backfill works with the consultant", "Site engineer", "2027-01-02", "sched"]].forEach(taskRow); [["Scaffold without a valid inspection tag", "open"], ["Worker without a helmet in the casting area", "closed"], ["Exposed power cable near the mixer", "closed"]].forEach(safetyRow); }
+</script></body></html>
